@@ -19,7 +19,6 @@ I build practical solutions that connect AI with the physical world: from FastAP
 - ❄️ **[Smart Cooling System](https://github.com/ahmadmourad/Smart-Cooling-System-IoT-Final-Project)** — Climate monitoring & cooling IoT system with dual-ESP32 nodes communicating over UART and MQTT.
 - 🎒 **[IoT Bag Monitoring & Tracking](https://drive.google.com/file/d/1nMcWIGhD4zmF1hKArtQWSM8jRTdjYU6C/view?usp=sharing)** — Cloud-based anti-theft tracking system on the Master of Things (MoT) platform with GPS, light sensing, and automated geofencing alerts.
 - 🚗 **[Autonomous 4WD Smart Car](https://github.com/ahmadmourad/Obstacle-avoidance-AND-autonomous-parking-Car)** — Obstacle avoidance and parking robot controlled over MQTT.
-- 
 
 <!--
 <img align="right" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="325" />
