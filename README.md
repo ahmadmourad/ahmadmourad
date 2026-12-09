@@ -1,5 +1,5 @@
 <div align="center">
-<h3> Assalamu alaikum السلام عليكم<img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30"></h2>
+<h3> Assalamu alaikum السلام عليكم<img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30"></h3>
 </div>
 
 #
