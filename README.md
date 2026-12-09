@@ -159,7 +159,7 @@ skills in real‑world projects.</strong> </li> -->
 
 ### 📫 &nbsp; How to reach me:
 <a href="mailto:workwithahmedm@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white"/></a> &nbsp;
-<a href="https://ahmedmourad.page"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ahmedmourad.page-9A3412?style=flat&logo=safari&logoColor=white"/></a> &nbsp;
+<a href="https://ahmedmourad.page"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-9A3412?style=flat&logo=safari&logoColor=white"/></a> &nbsp;
 <a href="https://www.kaggle.com/ahmedmourad1"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-%231A4F91.svg?&style=flat&logo=kaggle&logoColor=white&labelColor=1A4F91&color=1A4F91"/></a> &nbsp;
 <a href="https://codeforces.com/profile/ahmadmourad"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-%23FFCC66.svg?&style=flat&logo=codeforces&logoColor=white"/></a> &nbsp;
 <!-- <a href="https://www.linkedin.com/in/your-profile"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat&logo=linkedin&logoColor=white"/></a>
