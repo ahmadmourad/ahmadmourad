@@ -10,6 +10,8 @@
 
 **Intelligent Systems Graduate (B.Sc., Alexandria University) | Applied AI & IoT Engineer**
 
+🌐 **Portfolio & AI Assistant:** [ahmedmourad.page](https://ahmedmourad.page)
+
 I build practical solutions that connect AI with the physical world: from FastAPI web applications featuring RAG and form-filling automation, to camera-equipped ESP32 systems integrating dual-engine OCR, cloud LLM inference, and MQTT messaging.
 
 - 🩺 **[MediCare](https://github.com/ahmadmourad/medicare-agentic-rag)** — AI-powered medical & pharmacy web assistant with RAG, FastAPI, and intent classification ([Live Demo](https://medicare-agentic-rag.vercel.app/)).
@@ -17,6 +19,7 @@ I build practical solutions that connect AI with the physical world: from FastAP
 - ❄️ **[Smart Cooling System](https://github.com/ahmadmourad/Smart-Cooling-System-IoT-Final-Project)** — Climate monitoring & cooling IoT system with dual-ESP32 nodes communicating over UART and MQTT.
 - 🎒 **[IoT Bag Monitoring & Tracking](https://drive.google.com/file/d/1nMcWIGhD4zmF1hKArtQWSM8jRTdjYU6C/view?usp=sharing)** — Cloud-based anti-theft tracking system on the Master of Things (MoT) platform with GPS, light sensing, and automated geofencing alerts.
 - 🚗 **[Autonomous 4WD Smart Car](https://github.com/ahmadmourad/Obstacle-avoidance-AND-autonomous-parking-Car)** — Obstacle avoidance and parking robot controlled over MQTT.
+- 
 
 <!--
 <img align="right" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="325" />
@@ -159,6 +162,7 @@ skills in real‑world projects.</strong> </li> -->
 <a href="mailto:workwithahmedm@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white"/></a> &nbsp;
 <a href="https://www.kaggle.com/ahmedmourad1"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-%231A4F91.svg?&style=flat&logo=kaggle&logoColor=white&labelColor=1A4F91&color=1A4F91"/></a> &nbsp;
 <a href="https://codeforces.com/profile/ahmadmourad"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-%23FFCC66.svg?&style=flat&logo=codeforces&logoColor=white"/></a> &nbsp;
+<a href="https://ahmedmourad.page"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ahmedmourad.page-9A3412?style=flat&logo=safari&logoColor=white"/></a> &nbsp;
 <!-- <a href="https://www.linkedin.com/in/your-profile"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat&logo=linkedin&logoColor=white"/></a>
  <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="LinkedIn" width="20" /> -->
 
