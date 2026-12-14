@@ -14,7 +14,7 @@
 
 I build practical solutions that connect AI with the physical world: from FastAPI web applications featuring RAG and form-filling automation, to camera-equipped ESP32 systems integrating dual-engine OCR, cloud LLM inference, and MQTT messaging.
 
-- 🩺 **[MediCare](https://github.com/ahmadmourad/medicare-agentic-rag)** — AI-powered medical & pharmacy web assistant with RAG, FastAPI, and intent classification ([Live Demo](https://medicare-agentic-rag.vercel.app/)).
+- 🩺 **[ChatMedic](https://github.com/ahmadmourad/chatmedic-agentic-rag)** — AI-powered medical & pharmacy web assistant with RAG, FastAPI, and intent classification ([Live Demo](https://medicare-agentic-rag.vercel.app/)).
 - 👓 **[Mubsir](https://drive.google.com/drive/folders/1iqz_WihJHR3i3eeS4onrWyY0AkY31FF9?usp=sharing)** — Wearable assistive reading glasses featuring a dual-engine VLM OCR pipeline and Groq LPUs.
 - ❄️ **[Smart Cooling System](https://github.com/ahmadmourad/Smart-Cooling-System-IoT-Final-Project)** — Climate monitoring & cooling IoT system with dual-ESP32 nodes communicating over UART and MQTT.
 - 🎒 **[IoT Bag Monitoring & Tracking](https://drive.google.com/file/d/1nMcWIGhD4zmF1hKArtQWSM8jRTdjYU6C/view?usp=sharing)** — Cloud-based anti-theft tracking system on the Master of Things (MoT) platform with GPS, light sensing, and automated geofencing alerts.
